@@ -1,4 +1,4 @@
-local GITHUB_USER = "ShadowElKovak"
+local GITHUB_USER = "ShadowTheAtomic"
 local GITHUB_REPO = "kovak-hub"
 local GITHUB_BRANCH = "main"
 
